@@ -1,1024 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="images/mukesh-logo-new.png">
-
-<title>Blog | Mukesh Roy</title>
-
-<meta name="description"
-content="Practical SEO, digital marketing, React, Next.js, AWS and career tutorials by Mukesh Roy, an SEO consultant in India.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO Blog — Local SEO, GBP & AI SEO Guides | Mukesh Roy</title>
+<meta name="description" content="Practical SEO guides for Indian businesses: Google Business Profile checklist, local SEO fixes, and how AEO/GEO gets you mentioned in ChatGPT and Google AI Overviews.">
 <meta name="author" content="Mukesh Roy">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="LtxIk8WAgZlvK-962w5bCOTvxaMq0-XxMbfVLT039oc">
+<meta name="theme-color" content="#0B1020">
 <link rel="canonical" href="https://mukesh113.vercel.app/blog.html">
-<meta property="og:type" content="blog">
-<meta property="og:title" content="SEO & Digital Marketing Blog | Mukesh Roy">
-<meta property="og:description" content="Actionable tutorials on SEO, digital marketing, React, Next.js, AWS and career growth.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mukesh Roy — MarketingMela">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="SEO Blog — Local SEO, GBP & AI SEO Guides | Mukesh Roy">
+<meta property="og:description" content="Practical SEO guides for Indian businesses: Google Business Profile checklist, local SEO fixes, and how AEO/GEO gets you mentioned in ChatGPT and Google AI Overviews.">
 <meta property="og:url" content="https://mukesh113.vercel.app/blog.html">
-<meta property="og:image" content="https://mukesh113.vercel.app/images/mukesh-logo-new.png">
-<meta property="og:site_name" content="Mukesh Roy">
+<meta property="og:image" content="https://mukesh113.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SEO & Digital Marketing Blog | Mukesh Roy">
-<meta name="twitter:description" content="Practical guides for SEO, development and digital growth.">
-<meta name="twitter:image" content="https://mukesh113.vercel.app/images/mukesh-logo-new.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Blog","@id":"https://mukesh113.vercel.app/blog.html#blog","url":"https://mukesh113.vercel.app/blog.html","name":"SEO and Digital Marketing Blog","description":"Practical tutorials by Mukesh Roy.","author":{"@type":"Person","name":"Mukesh Roy","url":"https://mukesh113.vercel.app/"},"inLanguage":"en-IN"}
-</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
-}
-
-body{
-font-family:'Poppins',sans-serif;
-background:#ffffff;
-color:#1d2433;
-}
-
-a{
-text-decoration:none;
-color:inherit;
-}
-
-img{
-width:100%;
-display:block;
-}
-
-.container{
-width:90%;
-max-width:1250px;
-margin:auto;
-}
-
-/*======================
-NAVBAR
-=======================*/
-
-header{
-width:100%;
-background:#fff;
-position:sticky;
-top:0;
-z-index:999;
-border-bottom:1px solid #ececec;
-}
-
-nav{
-height:82px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-}
-
-.logo{
-font-size:34px;
-font-weight:700;
-font-family:Georgia,serif;
-display:flex;
-align-items:center;
-gap:10px;
-}
-
-.logo img{
-width:42px;
-height:42px;
-border-radius:50%;
-object-fit:cover;
-}
-
-.logo span{
-color:#c89b3c;
-}
-
-.menu{
-display:flex;
-gap:35px;
-}
-
-.menu a{
-font-weight:500;
-transition:.3s;
-}
-
-.menu a:hover{
-color:#c89b3c;
-}
-
-.hire-btn{
-background:#111827;
-color:#fff;
-padding:14px 26px;
-border-radius:8px;
-transition:.3s;
-}
-
-.hire-btn:hover{
-background:#c89b3c;
-}
-
-/*=====================
-HERO
-======================*/
-
-.hero{
-
-padding:90px 0;
-
-}
-
-.hero-grid{
-
-display:grid;
-grid-template-columns:1fr 500px;
-align-items:center;
-gap:70px;
-
-}
-
-.badge{
-
-display:inline-block;
-background:#e9fff1;
-padding:10px 22px;
-border-radius:30px;
-color:#16a34a;
-font-size:14px;
-margin-bottom:25px;
-
-}
-
-.hero h4{
-
-color:#c89b3c;
-letter-spacing:2px;
-font-weight:600;
-margin-bottom:20px;
-
-}
-
-.hero h1{
-
-font-size:72px;
-line-height:1.1;
-font-family:Georgia,serif;
-margin-bottom:25px;
-
-}
-
-.hero h1 span{
-
-color:#c89b3c;
-font-style:italic;
-
-}
-
-.hero p{
-
-font-size:18px;
-line-height:1.8;
-color:#666;
-margin-bottom:35px;
-
-}
-
-.hero-btn{
-
-display:inline-block;
-background:#111827;
-color:#fff;
-padding:15px 34px;
-border-radius:10px;
-transition:.3s;
-
-}
-
-.hero-btn:hover{
-
-background:#c89b3c;
-
-}
-
-.hero img{
-
-border-radius:22px;
-box-shadow:0 20px 50px rgba(0,0,0,.15);
-
-}
-
-/*=========================
-SEARCH
-==========================*/
-
-.search{
-
-padding:40px 0;
-
-}
-
-.search-box{
-
-display:flex;
-align-items:center;
-background:#fff;
-border-radius:50px;
-box-shadow:0 10px 30px rgba(0,0,0,.08);
-overflow:hidden;
-
-}
-
-.search-box input{
-
-flex:1;
-border:none;
-outline:none;
-padding:20px;
-font-size:17px;
-
-}
-
-.search-box button{
-
-border:none;
-background:#111827;
-color:#fff;
-padding:20px 35px;
-cursor:pointer;
-
-}
-
-/*==========================
-CATEGORY
-===========================*/
-
-.categories{
-
-padding:30px 0;
-
-}
-
-.cat-list{
-
-display:flex;
-gap:15px;
-flex-wrap:wrap;
-
-}
-
-.cat{
-
-padding:12px 24px;
-border-radius:50px;
-background:#f5f5f5;
-cursor:pointer;
-transition:.3s;
-
-}
-
-.cat.active{
-
-background:#111827;
-color:#fff;
-
-}
-
-.cat:hover{
-
-background:#c89b3c;
-color:#fff;
-
-}
-
-/*==========================
-FEATURED BLOG
-===========================*/
-
-.featured{
-
-padding:70px 0;
-
-}
-
-.section-title{
-
-font-size:40px;
-font-family:Georgia,serif;
-margin-bottom:40px;
-
-}
-
-.featured-card{
-
-display:grid;
-grid-template-columns:450px 1fr;
-gap:40px;
-background:#fff;
-border-radius:20px;
-box-shadow:0 20px 50px rgba(0,0,0,.08);
-overflow:hidden;
-
-}
-
-.featured-card img{
-
-height:100%;
-object-fit:cover;
-
-}
-
-.feature-content{
-
-padding:40px;
-
-}
-
-.tag{
-
-display:inline-block;
-background:#c89b3c;
-color:#fff;
-padding:8px 16px;
-border-radius:30px;
-font-size:13px;
-margin-bottom:18px;
-
-}
-
-.feature-content h2{
-
-font-size:38px;
-margin-bottom:18px;
-
-}
-
-.feature-content p{
-
-color:#666;
-line-height:1.9;
-margin-bottom:25px;
-
-}
-
-.meta{
-
-display:flex;
-gap:20px;
-color:#888;
-margin-bottom:30px;
-
-}
-
-.read-btn{
-
-display:inline-block;
-padding:14px 30px;
-background:#111827;
-color:#fff;
-border-radius:10px;
-transition:.3s;
-
-}
-
-.read-btn:hover{
-
-background:#c89b3c;
-
-}
-
-@media(max-width:992px){
-
-.hero-grid,
-.featured-card{
-
-grid-template-columns:1fr;
-
-}
-
-.hero h1{
-
-font-size:50px;
-
-}
-
-.menu{
-
-display:none;
-
-}
-
-}
-.blogs{
-padding:80px 0;
-}
-
-.blog-grid{
-
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
-gap:35px;
-
-}
-
-.blog-card{
-
-background:#fff;
-border-radius:18px;
-overflow:hidden;
-box-shadow:0 15px 35px rgba(0,0,0,.08);
-transition:.35s;
-
-}
-
-.blog-card:hover{
-
-transform:translateY(-10px);
-
-}
-
-.blog-card img{
-
-height:220px;
-object-fit:cover;
-
-}
-
-.blog-content{
-
-padding:28px;
-
-}
-
-.blog-tag{
-
-background:#c89b3c;
-color:#fff;
-padding:6px 15px;
-border-radius:30px;
-font-size:13px;
-
-}
-
-.blog-content h3{
-
-margin:18px 0;
-font-size:24px;
-
-}
-
-.blog-content p{
-
-color:#666;
-line-height:1.7;
-margin-bottom:20px;
-
-}
-
-.blog-meta{
-
-display:flex;
-justify-content:space-between;
-margin-bottom:20px;
-color:#888;
-font-size:14px;
-
-}
-
-.blog-btn{
-
-display:inline-block;
-padding:12px 24px;
-background:#111827;
-color:#fff;
-border-radius:8px;
-transition:.3s;
-
-}
-
-.blog-btn:hover{
-
-background:#c89b3c;
-
-}
-
-/* Emerald Premium theme */
-body{background:#f3f7f1;color:#18352c;}
-header{background:#fffdf8;border-bottom-color:#d9e6dc;}
-.logo span,.menu a:hover,.hero h1 span,.blog-tag{color:#b4863b;}
-.hero,.hire-btn,.blog-btn{background:#0f3d32;}
-.hero-btn,.hire-btn:hover,.blog-btn:hover{background:#b4863b;}
-.blogs{background:#eaf3eb;}
-.blog-card{background:#fffdf8;border-color:#d9e6dc;}
-.hero, .blogs { position:relative; overflow:hidden; }
-header { box-shadow:0 8px 24px rgba(15,61,50,.06); }
-.blog-card { border:1px solid #d9e6dc; box-shadow:0 16px 36px rgba(15,61,50,.08); }
-.blog-card:hover { transform:translateY(-8px); box-shadow:0 22px 42px rgba(15,61,50,.14); }
-.hero-btn, .hire-btn, .blog-btn { box-shadow:0 8px 18px rgba(15,61,50,.14); }
-.hero-btn:hover, .hire-btn:hover, .blog-btn:hover { transform:translateY(-2px); }
-
-/* Cream Terracotta Editorial theme */
-body { background:#f8eee5; color:#38251f; }
-header { background:#fffaf2; border-bottom-color:#ead7cc; box-shadow:0 8px 24px rgba(91,48,35,.08); }
-.logo, .menu a { color:#38251f; }
-.logo span,.menu a:hover,.hero h1 span,.blog-tag { color:#b65f45; }
-.hero { background:linear-gradient(135deg,#3b211b,#804532); color:#fffaf2; }
-.hero-btn, .hire-btn, .blog-btn { background:#3b211b; color:#fffaf2; }
-.hero-btn:hover, .hire-btn:hover, .blog-btn:hover { background:#b65f45; }
-.blogs { background:#f3dfd2; }
-.blog-card { background:#fffaf2; border-color:#ead7cc; box-shadow:0 16px 36px rgba(91,48,35,.1); color:#38251f; }
-.blog-card:hover { box-shadow:0 22px 42px rgba(91,48,35,.16); }
-.blog-content p { color:#8d7165; }
-.nav-inner { width:90%; max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; }
-.nav-menu { display:flex; align-items:center; gap:8px; list-style:none; }
-.nav-menu a { font-size:13px; font-weight:500; color:#65483d; padding:6px 12px; }
-.nav-hire { padding:9px 20px; background:#3b211b; color:#fffaf2; font-size:12px; font-weight:600; letter-spacing:.05em; border-radius:3px; }
-.nav-hire:hover { background:#b65f45; }
-@media(max-width:992px){.nav-menu{display:none;}}
-  
-</style>
-
+<meta name="twitter:title" content="SEO Blog — Local SEO, GBP & AI SEO Guides | Mukesh Roy">
+<meta name="twitter:description" content="Practical SEO guides for Indian businesses: Google Business Profile checklist, local SEO fixes, and how AEO/GEO gets you mentioned in ChatGPT and Google AI Overviews.">
+<meta name="twitter:image" content="https://mukesh113.vercel.app/og-image.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://mukesh113.vercel.app/#website","url":"https://mukesh113.vercel.app/","name":"Mukesh Roy — MarketingMela","inLanguage":"en-IN","publisher":{"@id":"https://mukesh113.vercel.app/#person"}},{"@type":"Person","@id":"https://mukesh113.vercel.app/#person","name":"Mukesh Roy","jobTitle":"SEO & Digital Marketing Consultant (Freelance)","url":"https://mukesh113.vercel.app/","image":"https://mukesh113.vercel.app/mukesh-roy.jpg","email":"mailto:mukeshroy1132003@gmail.com","telephone":"+918595080159","worksFor":{"@id":"https://mukesh113.vercel.app/#business"},"knowsAbout":["Search Engine Optimization","Local SEO","Google Business Profile","Technical SEO","Answer Engine Optimization","Generative Engine Optimization","Link Building","Content Marketing"],"address":{"@type":"PostalAddress","addressLocality":"New Delhi","addressRegion":"Delhi","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/mukesh-roy-seo-digital-marketing-expert-freelance/","https://www.instagram.com/itsmukeshroy113/","https://www.facebook.com/profile.php?id=100076333673493"]},{"@type":"ProfessionalService","@id":"https://mukesh113.vercel.app/#business","name":"MarketingMela — Mukesh Roy","slogan":"Your Digital Partner","url":"https://mukesh113.vercel.app/","image":"https://mukesh113.vercel.app/og-image.jpg","telephone":"+918595080159","email":"mukeshroy1132003@gmail.com","priceRange":"₹₹","founder":{"@id":"https://mukesh113.vercel.app/#person"},"address":{"@type":"PostalAddress","addressLocality":"New Delhi","addressRegion":"Delhi","postalCode":"110043","addressCountry":"IN"},"areaServed":[{"@type":"Country","name":"India"},"Worldwide (remote)"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"19:00"}],"sameAs":["https://www.linkedin.com/in/mukesh-roy-seo-digital-marketing-expert-freelance/","https://www.instagram.com/itsmukeshroy113/","https://www.facebook.com/profile.php?id=100076333673493"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"SEO & Digital Marketing Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"SEO Services"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Local SEO & Google Business Profile Optimization"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Technical SEO & SEO Audits"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AEO, GEO & AI SEO"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Off-page SEO & Link Building"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"SEO Content & Blog Writing"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website Design"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lead Generation"}}]}},{"@type":"Blog","@id":"https://mukesh113.vercel.app/blog.html#blog","url":"https://mukesh113.vercel.app/blog.html","name":"Mukesh Roy SEO Blog","blogPost":[{"@type":"BlogPosting","headline":"Google Business Profile checklist for clinics & local businesses in India","description":"The exact checklist I use to get clinics and local businesses into the Google Maps 3-pack.","url":"https://mukesh113.vercel.app/blog.html#gbp-checklist","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://mukesh113.vercel.app/#person"},"publisher":{"@id":"https://mukesh113.vercel.app/#person"},"inLanguage":"en-IN"},{"@type":"BlogPosting","headline":"AEO & GEO explained: how to get your business mentioned by ChatGPT, Gemini & Google AI Overviews","description":"Search is changing. Here’s how to make sure AI tools recommend your brand.","url":"https://mukesh113.vercel.app/blog.html#aeo-geo-guide","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://mukesh113.vercel.app/#person"},"publisher":{"@id":"https://mukesh113.vercel.app/#person"},"inLanguage":"en-IN"},{"@type":"BlogPosting","headline":"Local SEO for Indian small businesses: 10 things to fix this week","description":"A no-fluff list you can start on today — no big budget needed.","url":"https://mukesh113.vercel.app/blog.html#local-seo-india","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://mukesh113.vercel.app/#person"},"publisher":{"@id":"https://mukesh113.vercel.app/#person"},"inLanguage":"en-IN"}]}]}</script>
 </head>
-
 <body>
-
-<header>
-
-<div class="nav-inner">
-<a href="index.html" class="logo">
-<img src="images/mukesh-logo-new.png" alt="Mukesh Roy">
-<span>Mukesh Roy</span>
-</a>
-<ul class="nav-menu">
-<li><a href="index.html">Home</a></li>
-<li><a href="index.html#services">Services</a></li>
-<li><a href="pricing.html">Pricing</a></li>
-<li><a href="index.html#cases">Results</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-<a href="contact.html" class="nav-hire">Hire Me →</a>
-</div>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="Mukesh Roy — home">
+      <img src="mukesh-logo-new.png" alt="Mukesh Roy" width="42" height="42">
+      <span><b>Mukesh Roy</b><small>MarketingMela · Your Digital Partner</small></span>
+    </a>
+    <nav aria-label="Main"><ul class="menu" id="menu"><li><a href="index.html">Home</a></li><li><a href="index.html#services">Services</a></li><li><a href="index.html#work">Work</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog.html" aria-current="page">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="contact.html">Free SEO Audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="burger" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
 </header>
 
-<section class="hero">
-
-<div class="container">
-
-<div class="hero-grid">
-
-<div>
-
-<div class="badge">
-🟢 Latest Articles & Tutorials
-</div>
-
-<h4>
-SEO • REACT • NEXT.JS • AWS
-</h4>
-
-<h1>
-
-Grow Your
-<span>Skills</span>
-
-With Practical Guides.
-
-</h1>
-
-<p>
-
-Learn SEO, Digital Marketing,
-React, Next.js, JavaScript,
-AWS, Docker and Career Tips with
-easy step-by-step tutorials.
-
-</p>
-
-<a href="#blogs" class="hero-btn">
-
-Explore Articles →
-
-</a>
-
-</div>
-
-<div>
-
-<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Digital marketing and SEO workspace" loading="lazy" decoding="async">
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="search">
-
-<div class="container">
-
-<div class="search-box">
-
-<input
-type="text"
-id="search"
-placeholder="Search blog articles...">
-
-<button>
-
-<i class="fa fa-search"></i>
-
-</button>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="categories">
-
-<div class="container">
-
-<div class="cat-list">
-
-<div class="cat active">
-All
-</div>
-
-<div class="cat">
-SEO
-</div>
-
-<div class="cat">
-React
-</div>
-
-<div class="cat">
-Next.js
-</div>
-
-<div class="cat">
-JavaScript
-</div>
-
-<div class="cat">
-AWS
-</div>
-
-<div class="cat">
-Docker
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="featured">
-
-<div class="container">
-
-<h2 class="section-title">
-
-Featured Article
-
-</h2>
-
-<div class="featured-card">
-
-<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900" alt="Developer writing code for an SEO guide" loading="lazy" decoding="async">
-
-<div class="feature-content">
-
-<div class="tag">
-
-Featured
-
-</div>
-
-<h2>
-
-Complete SEO Guide
-for Beginners in 2026
-
-</h2>
-
-<div class="meta">
-
-<span>📅 July 2026</span>
-
-<span>⏱ 8 min read</span>
-
-</div>
-
-<p>
-
-Master technical SEO,
-keyword research,
-on-page optimization,
-off-page SEO,
-Core Web Vitals
-and Google Search Console
-step-by-step.
-
-</p>
-
-<a href="#" class="read-btn">
-
-Read Article →
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- BLOG CARDS START HERE -->
-
-<div id="blogs"></div>
-<section class="blogs">
-
-<div class="container">
-
-<h2 class="section-title">
-Latest Articles
-</h2>
-
-<div class="blog-grid">
-
-<!-- Card 1 -->
-
-<div class="blog-card">
-
-<img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800" alt="On-page SEO and website code" loading="lazy" decoding="async">
-
-<div class="blog-content">
-
-<span class="blog-tag">SEO</span>
-
-<h3>
-Complete On-Page SEO Guide
-</h3>
-
-<p>
-
-Learn how to optimize title,
-meta description, headings,
-images and URLs for better ranking.
-
-</p>
-
-<div class="blog-meta">
-
-<span>📅 July 2026</span>
-
-<span>5 min</span>
-
-</div>
-
-<a href="#" class="blog-btn">
-Read More →
-</a>
-
-</div>
-
-</div>
-
-<!-- Card 2 -->
-
-<div class="blog-card">
-
-<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800" alt="JavaScript code editor for a React tutorial" loading="lazy" decoding="async">
-
-<div class="blog-content">
-
-<span class="blog-tag">React</span>
-
-<h3>
-React Hooks Explained
-</h3>
-
-<p>
-
-Understand useState,
-useEffect and custom hooks
-with real examples.
-
-</p>
-
-<div class="blog-meta">
-
-<span>📅 July 2026</span>
-
-<span>7 min</span>
-
-</div>
-
-<a href="#" class="blog-btn">
-Read More →
-</a>
-
-</div>
-
-</div>
-
-<!-- Card 3 -->
-
-<div class="blog-card">
-
-<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Laptop showing a Next.js portfolio project" loading="lazy" decoding="async">
-
-<div class="blog-content">
-
-<span class="blog-tag">
-Next.js
-</span>
-
-<h3>
-
-Build Portfolio with Next.js
-
-</h3>
-
-<p>
-
-Step-by-step portfolio
-website using Next.js
-and Vercel.
-
-</p>
-
-<div class="blog-meta">
-
-<span>📅 June 2026</span>
-
-<span>8 min</span>
-
-</div>
-
-<a href="#" class="blog-btn">
-
-Read More →
-
-</a>
-
-</div>
-
-</div>
-
-<!-- Card 4 -->
-
-<div class="blog-card">
-
-<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="Modern JavaScript development workspace" loading="lazy" decoding="async">
-
-<div class="blog-content">
-
-<span class="blog-tag">
-JavaScript
-</span>
-
-<h3>
-
-JavaScript ES2025 Guide
-
-</h3>
-
-<p>
-
-Everything about
-modern JavaScript features
-with examples.
-
-</p>
-
-<div class="blog-meta">
-
-<span>📅 June 2026</span>
-
-<span>6 min</span>
-
-</div>
-
-<a href="#" class="blog-btn">
-
-Read More →
-
-</a>
-
-</div>
-
-</div>
-
-<!-- Card 5 -->
-
-<div class="blog-card">
-
-<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800" alt="Cloud development and AWS deployment workspace" loading="lazy" decoding="async">
-
-<div class="blog-content">
-
-<span class="blog-tag">
-AWS
-</span>
-
-<h3>
-
-Deploy Website on AWS
-
-</h3>
-
-<p>
-
-Complete beginner guide
-to AWS EC2 deployment.
-
-</p>
-
-<div class="blog-meta">
-
-<span>📅 May 2026</span>
-
-<span>10 min</span>
-
-</div>
-
-<a href="#" class="blog-btn">
-
-Read More →
-
-</a>
-
-</div>
-
-</div>
-
-<!-- Card 6 -->
-
-<div class="blog-card">
-
-<img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?w=800" alt="Docker and software development setup" loading="lazy" decoding="async">
-
-<div class="blog-content">
-
-<span class="blog-tag">
-Docker
-</span>
-
-<h3>
-
-Docker for Beginners
-
-</h3>
-
-<p>
-
-Containerize your applications
-like a professional developer.
-
-</p>
-
-<div class="blog-meta">
-
-<span>📅 May 2026</span>
-
-<span>9 min</span>
-
-</div>
-
-<a href="#" class="blog-btn">
-
-Read More →
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> / Blog</div>
+  <h1>Practical SEO for <span style="color:var(--accent)">Indian businesses</span>.</h1>
+  <p>Straightforward guides from real client work — local SEO, Google Business Profile and the new world of AI search.</p>
+</div></section>
+<section style="padding-top:64px;padding-bottom:24px"><div class="wrap"><div class="posts"><a class="post-card rv" href="#gbp-checklist"><span class="tag">Local SEO</span><h3>Google Business Profile checklist for clinics & local businesses in India</h3><p>The exact checklist I use to get clinics and local businesses into the Google Maps 3-pack.</p><div class="meta"><span>7 min read</span><b>Read →</b></div></a><a class="post-card rv" href="#aeo-geo-guide"><span class="tag">AI SEO</span><h3>AEO & GEO explained: how to get your business mentioned by ChatGPT, Gemini & Google AI Overviews</h3><p>Search is changing. Here’s how to make sure AI tools recommend your brand.</p><div class="meta"><span>6 min read</span><b>Read →</b></div></a><a class="post-card rv" href="#local-seo-india"><span class="tag">Local SEO</span><h3>Local SEO for Indian small businesses: 10 things to fix this week</h3><p>A no-fluff list you can start on today — no big budget needed.</p><div class="meta"><span>5 min read</span><b>Read →</b></div></a></div></div></section>
+<div class="wrap"><article class="article" id="gbp-checklist"><span class="tag">Local SEO</span><h2>Google Business Profile checklist for clinics & local businesses in India</h2><div class="byline">By Mukesh Roy · December 2026 · 7 min read</div>
+<p>For most local businesses in India — clinics, coaching centres, salons, service providers — the first thing a customer sees is not your website. It’s your <strong>Google Business Profile</strong> in the Maps results. If you’re not in the top 3 for “your service near me”, most of those calls go to a competitor.</p>
+<h3>1. Get the basics 100% right</h3>
+<ul>
+<li><strong>Business name</strong> exactly as it appears on your signboard — don’t stuff keywords, it can get your profile suspended.</li>
+<li><strong>Primary category</strong> is the single biggest ranking factor you control. Pick the most specific one (e.g. “Fertility clinic”, not just “Clinic”), then add relevant secondary categories.</li>
+<li><strong>Address, phone and hours</strong> must match your website and other listings exactly (this is called NAP consistency).</li>
+</ul>
+<h3>2. Fill every section</h3>
+<p>Add services with short descriptions, a keyword-rich (but natural) business description, opening date, attributes, appointment link and WhatsApp/booking options. Incomplete profiles rank lower and convert worse.</p>
+<h3>3. Photos that build trust</h3>
+<p>Upload real photos of your outside signboard, reception, team and facilities. Add new photos every week. Profiles with fresh, genuine photos get more clicks for directions and calls.</p>
+<h3>4. A steady review system</h3>
+<p>Reviews matter for both ranking and trust. Ask every happy customer, make it easy with a short review link or QR code, and <strong>reply to every review</strong> — politely, including negative ones. Never buy fake reviews; Google removes them and can penalise your profile.</p>
+<h3>5. Post weekly</h3>
+<p>Use Google Posts for offers, health tips, FAQs and updates. It keeps the profile active and gives Google more context about your services.</p>
+<h3>6. Build local citations</h3>
+<p>List your business consistently on trusted directories (Justdial, Sulekha, Practo for doctors, IndiaMART for suppliers, etc.). Same name, address and phone everywhere.</p>
+<div class="callout"><strong>Quick test:</strong> search your main service + “near me” from your own area. If you’re not in the top 3, start with category, completeness and reviews — that’s where most profiles lose.</div>
+</article><article class="article" id="aeo-geo-guide"><span class="tag">AI SEO</span><h2>AEO & GEO explained: how to get your business mentioned by ChatGPT, Gemini & Google AI Overviews</h2><div class="byline">By Mukesh Roy · December 2026 · 6 min read</div>
+<p>More people now ask ChatGPT, Gemini, Perplexity or Google’s AI Overviews questions like “best IVF centre in Jabalpur” or “good digital marketing freelancer in Delhi”. These tools give one answer — and if your business isn’t in it, you’re invisible.</p>
+<h3>What do AEO and GEO mean?</h3>
+<ul>
+<li><strong>AEO (Answer Engine Optimization)</strong> — structuring your content so it can be pulled directly as an answer (featured snippets, AI Overviews, voice search).</li>
+<li><strong>GEO (Generative Engine Optimization)</strong> — making your brand a trusted, well-described “entity” so AI models mention and cite you when they generate recommendations.</li>
+</ul>
+<h3>What actually helps</h3>
+<ol>
+<li><strong>Answer questions clearly.</strong> Add FAQ sections with direct, 2–3 sentence answers to the questions customers really ask.</li>
+<li><strong>Use schema markup.</strong> Organization, LocalBusiness, Person, Service and FAQPage schema help machines understand who you are and what you do.</li>
+<li><strong>Be consistent everywhere.</strong> The same name, description and contact details on your website, Google Business Profile, LinkedIn and directories.</li>
+<li><strong>Get mentioned on other sites.</strong> AI tools rely on what the web says about you — reviews, local news, directories, guest articles and industry lists.</li>
+<li><strong>Show real expertise.</strong> Author names, credentials, real photos, case details — the E-E-A-T signals Google already rewards.</li>
+<li><strong>Allow AI crawlers.</strong> Make sure your robots.txt doesn’t block bots like GPTBot, Google-Extended or PerplexityBot (unless you choose to).</li>
+</ol>
+<div class="callout">AEO and GEO don’t replace SEO — they’re built on top of it. A fast, well-structured site with good content and authority is still the foundation.</div>
+</article><article class="article" id="local-seo-india"><span class="tag">Local SEO</span><h2>Local SEO for Indian small businesses: 10 things to fix this week</h2><div class="byline">By Mukesh Roy · December 2026 · 5 min read</div>
+<p>You don’t need a big budget to start ranking locally. These ten fixes cost little or nothing and make a real difference.</p>
+<ol>
+<li><strong>Claim and verify</strong> your Google Business Profile.</li>
+<li><strong>Choose the right primary category</strong> — the most specific one that matches your main service.</li>
+<li><strong>Add your city/area</strong> naturally to your homepage title, H1 and service pages (e.g. “Skin Clinic in Jabalpur”).</li>
+<li><strong>Create one page per main service</strong> instead of listing everything on a single page.</li>
+<li><strong>Embed a Google Map</strong> and show your full address and phone on the contact page and footer.</li>
+<li><strong>Add a click-to-call and WhatsApp button</strong> — most local searches happen on mobile.</li>
+<li><strong>Make the site fast on mobile.</strong> Compress images and test with PageSpeed Insights.</li>
+<li><strong>Ask for reviews</strong> with a short link after every successful job or visit.</li>
+<li><strong>List on 10–15 trusted directories</strong> with identical name, address and phone.</li>
+<li><strong>Track results</strong> in Google Search Console and your Business Profile performance tab — calls, direction requests and website clicks.</li>
+</ol>
+<div class="callout">Want me to check these for your business? <a href="contact.html" style="color:#C24E10;font-weight:600">Request a free audit</a> and I’ll send you a prioritised list.</div>
+</article></div>
+<section><div class="wrap"><div class="cta rv"><div><h2>Want this done for you?</h2><p>I’ll audit your website and Google profile for free and show you the fastest wins.</p></div><div class="cta-actions"><a class="btn btn-primary" href="contact.html">Get free audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-wa" href="https://wa.me/918595080159?text=Hi%20Mukesh%2C%20I%20found%20your%20website%20and%20want%20to%20discuss%20SEO%20for%20my%20business." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.7 12 3.7s8.4 3.7 8.4 8.3-3.8 8.2-8.4 8.2z"/></svg> WhatsApp me</a></div></div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="mukesh-logo-new.png" alt="" width="42" height="42" loading="lazy"><span><b>Mukesh Roy</b><small>MarketingMela · Your Digital Partner</small></span></a>
+        <p>Freelance SEO &amp; digital marketing consultant in New Delhi. Helping Indian businesses get found on Google, Maps and AI search.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/mukesh-roy-seo-digital-marketing-expert-freelance/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5z"/></svg></a>
+          <a href="https://www.instagram.com/itsmukeshroy113/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100076333673493" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.6l.4-4h-4V6.3c0-1 .2-1.3 1.1-1.3H18V0h-3.8C10.6 0 9 1.6 9 4.6V8z"/></svg></a>
+          <a href="https://wa.me/918595080159?text=Hi%20Mukesh%2C%20I%20found%20your%20website%20and%20want%20to%20discuss%20SEO%20for%20my%20business." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" ><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.7 12 3.7s8.4 3.7 8.4 8.3-3.8 8.2-8.4 8.2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">SEO Services</a></li>
+          <li><a href="index.html#services">Local SEO &amp; GBP</a></li>
+          <li><a href="index.html#services">Technical SEO Audit</a></li>
+          <li><a href="index.html#services">AEO, GEO &amp; AI SEO</a></li>
+          <li><a href="index.html#services">Website Design</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:+918595080159">+91 85950 80159</a></li>
+          <li><a href="mailto:mukeshroy1132003@gmail.com">mukeshroy1132003@gmail.com</a></li>
+          <li><a href="https://wa.me/918595080159?text=Hi%20Mukesh%2C%20I%20found%20your%20website%20and%20want%20to%20discuss%20SEO%20for%20my%20business." target="_blank" rel="noopener">WhatsApp chat</a></li>
+          <li>New Delhi, India · Mon–Sat</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="yr">2026</span> Mukesh Roy · MarketingMela. All rights reserved.</span>
+      <span>SEO · Local SEO · AEO · GEO · Web Design</span>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/918595080159?text=Hi%20Mukesh%2C%20I%20found%20your%20website%20and%20want%20to%20discuss%20SEO%20for%20my%20business." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.7 12 3.7s8.4 3.7 8.4 8.3-3.8 8.2-8.4 8.2z"/></svg></a>
+<script src="main.js" defer></script>
+</body>
+</html>
